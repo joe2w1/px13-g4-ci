@@ -1,1 +1,1 @@
-# Synthetic G4 exercise
+# G4 conflict
